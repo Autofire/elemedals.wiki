@@ -4,3 +4,5 @@ This wiki's purpose is to document, in one place, the progress made and where th
 
 This wiki will hold a sparse list of all the monsters and weapons in the game. It will also be subject to spoilers, so unless you are a developer, tread with caution!
 
+### Prologues
+* [Eon Prologue 1](https://github.com/Autofire/elemedals/wiki/Eon-Prologue-1)

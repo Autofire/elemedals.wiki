@@ -18,3 +18,5 @@ Getting hit by Shadow Damage while the target is Shadowed will increase the dura
 
 ### Elemental Damage
 Elemental Damage can't deal damage directly, but **disrupts** the target. This decreases the target's EP instantly. More Elemental Damage causes a greater disruption.
+
+Depending on how much EP was drained, the target cannot recover EP for a short time. This will have to be played with to get a good balance.

@@ -1,4 +1,4 @@
-If you've found yourself on this page, I assume you want to help. And I don't mean just spreading the word when I say "helping out," I mean helping make artwork and code and sounds and all that jazz.
+If you've found yourself on this page, I assume you want to help. And I don't mean just spreading the word when I say "helping out," (but that still is a help!) I mean helping make artwork and code and sounds and all that jazz.
 
 Well, if that is really what you'll do, I need to lay out a few things. If you've already worked on a project like this in the past, go ahead and skim to the end.
 

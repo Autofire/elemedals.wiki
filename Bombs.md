@@ -1,7 +1,7 @@
 Basically, bombs are going to get massively revamped. The intention is to fill up the bombing area of the game and make it much deeper and have a much higher skill ceiling while still being effective at what they're intended at doing and still being fun and easy to use.
 
 ### Basics
-Bombs will do a decent amount of damage, and will be subject to physics. You know, the standard stuff: falling, rolling, collision, etc. Their explosions will damage *anything* within their radius, including the player and any other potential allies. (Not that they're intended!)
+Bombs will do a decent amount of damage, and will be subject to physics. You know, the standard stuff: falling, rolling, collision, etc. Their explosions will damage *anything* within their radius, including the player and any other potential allies.
 
 Although this page isn't about armor, it is important to know that all demo gear will reduce backlash dealt by bombs, making them safer tools.
 

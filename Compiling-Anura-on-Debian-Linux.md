@@ -1,0 +1,63 @@
+Until this can be moved to Anura's wiki, this'll live here for now. Also understand that this process shall become **much** easier as I refine the process, so if this seems to complex right now, things should get much easier with time.
+
+Debian Linux Build Instructions
+===============================
+This was created using Wheezy. It should be a simpler process with a newer version.
+
+Getting Boost
+-------------
+First library to get is Boost. Don't bother to do anything else if this doesn't work. Get the latest version of Boost from the website (http://www.boost.org/), because, as of this writing, version 1.49.0 is on Debian's package manager. (1.54.0 on Sid, though. Boost 1.57.0 was used in this guide.)
+
+Extract Boost, jump into its source dir, and run
+
+`./bootstrap
+./b2 --with-iostreams --with-filesystem --with-regex --with-system`
+
+And then as root:
+`./b2 install --with-iostreams --with-filesystem --with-regex --with-system`
+
+Getting SDL2
+------------
+Also, you'll have to compile SDL2 yourself. It follows the standard build
+procedure. (See their INSTALL files.)
+
+- https://www.libsdl.org/
+- https://www.libsdl.org/projects/SDL_image/
+- https://www.libsdl.org/projects/SDL_ttf/
+- https://www.libsdl.org/projects/SDL_mixer/
+
+Other Dependencies
+------------------
+Finally, get these through Debian's package management:
+`ccache (recommended)
+libcairo2-dev
+libglew-dev
+libglw1-mesa-dev (probably required)
+libsdl-gfx1.2-dev`
+
+Building Anura and Running Elemedals
+------------------------------------
+If you haven't yet, run
+`git clone https://github.com/anura-engine/anura.git`
+
+Assuming everything worked, you should be able to run `make` in anura's source folder. That will create the `anura` executable in Anura source dir. If you don't do anything else, running Anura in a terminal will tell you that it cannot find the frogatto module. If it says that, everything worked!
+
+With your terminal, go to the `modules` folder in Anura's directory. Try this:
+
+`git clone https://github.com/Autofire/elemedals`
+
+If it works, from now on, you may run `git pull` within Elemedals' directory to update it. As easy as that!
+
+If git doesn't run, head over to the [(download page)](https://www.mediafire.com/folder/k5cao6wyuwuyf/Elemedals). Grab the latest **no-exec** version of Elemedals, and extract it into Anura's `modules` folder. You will have to do this for every update.
+
+Either way, once you have Elemedals installed, put your terminal in Anura's directory, and try `./anura --module=elemedals` to run the game.
+
+If running the game doesn't work...
+-----------------------------------
+If you get an error something (but not exactly) like this:
+
+`ASSERTION FAILED: No definition for object hittable
+At modules/lib_2d/data/classes/math.cfg 132:
+lib.math.angle(p1[0], p1[1], p2[0], p2[1])`
+
+Then grab `lib_2d.tar.gz` from the download link above, and extract its contents into the modules folder. This should fix the error. 

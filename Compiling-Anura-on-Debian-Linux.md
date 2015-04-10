@@ -25,9 +25,9 @@ If you need to reinstall Boost, you might find useful:
 
     $ su -c 'rm -rf /usr/local/lib/libboost_* /usr/local/include/boost/'
 
-If iostreams does not get well built, check if you already configured the packages `libz-dev` and `libbz2-dev`.    
+If libbost_iostreams does not get well built, check if you already configured the development packages for libz and bzip2, these are `zlib1g-dev` and `libbz2-dev`.    
 
-If with all these still won't work, consider using Boost 1.56.0 instead of 1.57.0.
+If with all these still won't work, consider using Boost 1.56.0 instead of 1.57.0, because 1.57.0 can have build problems and the Anura developers are actually building against 1.56.0.
 
 Getting SDL2
 ------------

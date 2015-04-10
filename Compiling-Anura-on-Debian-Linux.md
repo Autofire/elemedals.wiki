@@ -16,6 +16,19 @@ Extract Boost, jump into its source dir, and run
 And then as root:
 `./b2 install --with-iostreams --with-filesystem --with-regex --with-system`
 
+If you have any building problems, consider using this instead:
+
+    $ ./bootsrap.sh --with-libraries=iostreams,filesystem,regex,system
+    $ su -c './b2 install'
+
+If you need to reinstall Boost, you might find useful:
+
+    $ su -c 'rm -rf /usr/local/lib/libboost_* /usr/local/include/boost/'
+
+If iostreams does not get well built, check if you already configured the packages `libz-dev` and `libbz2-dev`.    
+
+If with all these still won't work, consider using Boost 1.56.0 instead of 1.57.0.
+
 Getting SDL2
 ------------
 Also, you'll have to compile SDL2 yourself. It follows the standard build
@@ -41,6 +54,8 @@ If you haven't yet, run
 `git clone https://github.com/anura-engine/anura.git`
 
 Assuming everything worked, you should be able to run `make` in anura's source folder. That will create the `anura` executable in Anura source dir. If you don't do anything else, running Anura in a terminal will tell you that it cannot find the frogatto module. If it says that, everything worked!
+
+If you could not built Anura, you might need to upgrade GCC. Wheezy ships GCC 4.7.2, but recent changes in Anura need the use of c++11 features not present in GCC 4.7. So if you still can't build, you can download GCC 4.8.X (4.8.4 works) and build and install it following its building instructions. However, if you did this, you will need to update your `/usr/lib/libstdc++` to point out to your new `/usr/local/lib32/libstdc++.so.6.0.XX` or `/usr/local/lib64/libstdc++.so.6.0.XX`, or (maybe better) run Anura as `$ LD_LIBRARY_PATH=/usr/local/lib32/ ./anura` or `$ LD_LIBRARY_PATH=/usr/local/lib64/ ./anura` instead of a plain `$ ./anura`.
 
 With your terminal, go to the `modules` folder in Anura's directory. Try this:
 

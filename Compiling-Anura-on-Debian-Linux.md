@@ -63,15 +63,15 @@ However, if you did this and compiled Anura with a custom GCC install living in 
 
 For that you could edit the symlinks `/usr/lib/libstdc++.so.6`, `/usr/lib/i386-linux-gnu/libstdc++.so.6` or `/usr/lib/x86_64-linux-gnu/libstdc++.so.6` to point to your new `/usr/local/lib32/libstdc++.so.6.0.XX` or `/usr/local/lib64/libstdc++.so.6.0.XX`, or (maybe better and safer) whenever you want to run Anura, run it as:
 
-    `$ LD_LIBRARY_PATH=/usr/local/lib32/ ./anura`
+    $ LD_LIBRARY_PATH=/usr/local/lib32/ ./anura
 
 or:
 
-    `$ LD_LIBRARY_PATH=/usr/local/lib64/ ./anura`
+    $ LD_LIBRARY_PATH=/usr/local/lib64/ ./anura
 
 instead of a plain `$ ./anura`.
 
-This second way, not changing system symlinks, means you are not changing the default libstdc++ for all the programs in your system that might use it and should hence be less invasive.
+This second way, not changing system symlinks, means you are not changing the default libstdc++ for all the programs in your system that might use it, hence being a lot less invasive.
 
 With your terminal, go to the `modules` folder in Anura's directory. Try this:
 

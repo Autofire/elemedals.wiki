@@ -55,7 +55,13 @@ If you haven't yet, run
 
 Assuming everything worked, you should be able to run `make` in anura's source folder. That will create the `anura` executable in Anura source dir. If you don't do anything else, running Anura in a terminal will tell you that it cannot find the frogatto module. If it says that, everything worked!
 
-If you could not built Anura, you might need to upgrade GCC. Wheezy ships GCC 4.7.2, but recent changes in Anura need the use of c++11 features not present in GCC 4.7. So if you still can't build, you can download GCC 4.8.X (4.8.4 works) and build and install it following its building instructions. However, if you did this, you will need to update your `/usr/lib/libstdc++` to point out to your new `/usr/local/lib32/libstdc++.so.6.0.XX` or `/usr/local/lib64/libstdc++.so.6.0.XX`, or (maybe better) run Anura as `$ LD_LIBRARY_PATH=/usr/local/lib32/ ./anura` or `$ LD_LIBRARY_PATH=/usr/local/lib64/ ./anura` instead of a plain `$ ./anura`.
+If you could not built Anura, you might need to upgrade GCC. Wheezy ships GCC 4.7.2, but recent changes in Anura need the use of c++11 features not present in GCC 4.7. So if you still can't build, you can download GCC 4.8.X (4.8.4 works) and build and install it following its building instructions.
+
+After a successfull GCC building and installation without changing GCC's default PREFIX, you should have a `/usr/local/bin/g++` that might override the default `/usr/bin/g++`.
+
+However, if you did this and compiled Anura with a custom GCC install living in `/usr/local/`, you will need to update the runtime environment accordingly. When you run './anura' you should get a GLIBC version error, beause the system is resolving libstdc++ as `/usr/lib/i386-linux-gnu/libstdc++.so.6.0.17` or `/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.17` (maybe an assumption here is that you installed the package `multiarch-support` somewhen) while you now will be wanting it to resolve to your new `/usr/local/lib32/libstdc++.so.6.0.XX` or `/usr/local/lib64/libstdc++.so.6.0.XX`.
+
+For that you could edit the `/usr/lib/libstdc++`, `/usr/lib/i386-linux-gnu/libstdc++.so` or `/usr/lib/x86_64-linux-gnu/libstdc++.so.6` to point to your new  or, or (maybe better and safer) whenever you want to run Anura, run it as `$ LD_LIBRARY_PATH=/usr/local/lib32/ ./anura` or `$ LD_LIBRARY_PATH=/usr/local/lib64/ ./anura` instead of a plain `$ ./anura`. This second way means you are not changing the default libstdc++ for all the programs in your system that might use it.
 
 With your terminal, go to the `modules` folder in Anura's directory. Try this:
 

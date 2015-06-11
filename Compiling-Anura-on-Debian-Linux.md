@@ -1,7 +1,7 @@
-Until this can be moved to Anura's wiki, this'll live here for now. Also understand that this process shall become **much** easier as I refine the process, so if this seems to complex right now, things should get much easier with time.
+Until this can be moved to Anura's wiki, this'll live here for now. **This is somewhat outdated. If you are using the latest Debian stable (Jessie), you can install Boost 1.55, getting around the tedium of installing Boost. As a matter of fact, you should be able to grab EVERYTHING using apt-get.**
 
-Debian Linux Build Instructions
-===============================
+Debian (Wheezy) Linux Build Instructions
+========================================
 This was created using Wheezy. It should be a simpler process with a newer version.
 
 Getting Boost

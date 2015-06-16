@@ -2,11 +2,12 @@ Until this can be moved to Anura's wiki, this'll live here for now.
 
 Debian (Jessie) Linux Build Instructions
 ========================================
-I have not yet tested it, but on the Frogatto IRC I was told that you could clone Anura and run 'CXXFLAGS=-I/usr/include/SDL2/ make' on a fresh install. Note, however that Elemedals is switching to Anura trunk! (And I do not know whether this person was compiling trunk or master.)
+I have not yet tested it, but on the Frogatto IRC I was told that you could clone Anura and run 'CXXFLAGS=-I/usr/include/SDL2/ make' after installing the dependencies. (libboost-all-dev works fine if you have bandwidth and disk space for it. See below for other dependencies.) Note, however that Elemedals is switching to Anura trunk! (And I do not know whether this person was compiling trunk or master.)
+
+Because I will be doing a fresh install of Debian soon, I will get to go through the process step-by-step.
 
 Debian (Wheezy) Linux Build Instructions
 ========================================
-This was created using Wheezy. It should be a simpler process with a newer version.
 
 Getting Boost
 -------------

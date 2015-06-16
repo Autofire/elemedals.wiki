@@ -1,4 +1,8 @@
-Until this can be moved to Anura's wiki, this'll live here for now. **This is somewhat outdated. If you are using the latest Debian stable (Jessie), you can install Boost 1.55, getting around the tedium of installing Boost. As a matter of fact, you should be able to grab EVERYTHING using apt-get.**
+Until this can be moved to Anura's wiki, this'll live here for now.
+
+Debian (Jessie) Linux Build Instructions
+========================================
+I have not yet tested it, but on the Frogatto IRC I was told that you could clone Anura and run 'CXXFLAGS=-I/usr/include/SDL2/ make' on a fresh install. Note, however that Elemedals is switching to Anura trunk! (And I do not know whether this person was compiling trunk or master.)
 
 Debian (Wheezy) Linux Build Instructions
 ========================================

@@ -15,20 +15,22 @@ First library to get is Boost. Don't bother to do anything else if this doesn't 
 
 Extract Boost, jump into its source dir, and run
 
-`./bootstrap
-./b2 --with-iostreams --with-filesystem --with-regex --with-system`
+`./bootstrap.sh`
+
+`./b2 --with-iostreams --with-filesystem --with-regex --with-system`
 
 And then as root:
 `./b2 install --with-iostreams --with-filesystem --with-regex --with-system`
 
 If you have any building problems, consider using this instead:
 
-    $ ./bootsrap.sh --with-libraries=iostreams,filesystem,regex,system
-    $ su -c './b2 install'
+`$ ./bootsrap.sh --with-libraries=iostreams,filesystem,regex,system`
+
+`$ su -c './b2 install'`
 
 If you need to reinstall Boost, you might find useful:
 
-    $ su -c 'rm -rf /usr/local/lib/libboost_* /usr/local/include/boost/'
+`$ su -c 'rm -rf /usr/local/lib/libboost_* /usr/local/include/boost/'`
 
 If libbost_iostreams does not get well built, check if you already configured the development packages for libz and bzip2, these are `zlib1g-dev` and `libbz2-dev`.    
 

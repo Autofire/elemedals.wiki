@@ -17,10 +17,10 @@ Extract Boost, jump into its source dir, and run
 
 `./bootstrap.sh`
 
-`./b2 --with-iostreams --with-filesystem --with-regex --with-system`
+`./b2 --with-iostreams --with-filesystem --with-regex --with-system --with-locale`
 
 And then as root:
-`./b2 install --with-iostreams --with-filesystem --with-regex --with-system`
+`./b2 install --with-iostreams --with-filesystem --with-regex --with-system --with-locale`
 
 If you have any building problems, consider using this instead:
 

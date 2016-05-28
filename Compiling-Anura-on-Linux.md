@@ -1,5 +1,7 @@
 Yes, you can download Anura from [their wiki](https://github.com/anura-engine/anura/wiki/Prebuilt-Binaries), but the build-bot isn't perfect and breaks from time to time. Also, if you're impatient it may be better if you can build stuff yourself. Besides, once it's working, you can really easily update stuff.
 
+If you can get that binary working, just skip down to the **Downloading Elemedals** section.
+
 Compilation Instructions
 ========================
 I'm going to assume you are able to download packages via a package manager. I've done this on Debian and on OpenSUSE. Since Anura uses the latest stable version of Boost, you'll need to build it unless you're using something like ArchLinux. **ALSO: I'm assuming you have the git packages installed.**
@@ -15,7 +17,6 @@ Make sure you have the development libraries in the list. I have links to the of
 - libcairo2-dev
 - libglew-dev
 - libglw1-mesa-dev (probably required)
-- libsdl-gfx1.2-dev (Not sure about this one...seems too old.)
 
 Compiling SDL is pretty straight forward, but you usually can just get it from your package manager.
 
@@ -78,3 +79,7 @@ git pull
 Finishing the Elemedals Installation
 ------------------------------------
 You can run Elemedals by invoking `./anura --module=elemedals` from the Anura directory, but this is tedious and doesn't invoke the auto-update feature. There's a better way: place [this file](https://raw.githubusercontent.com/Autofire/elemedals/master/master-config.cfg) in the folder where the `anura` executable is located. If done successfully, you can now run Elemedals just by running `./anura`.
+
+Final Notes
+-----------
+Keep in mind that the instructions given here apply to just about every module. So...anywhere where you see *elemedals*, you could substitute it with the name of another module. So...you could run `./anura --utility=install_module citadel` to install that game, and then you could run it with `./anura --module=citadel`. Fun stuff!

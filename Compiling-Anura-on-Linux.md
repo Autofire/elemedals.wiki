@@ -12,7 +12,7 @@ Make sure you have the development libraries in the list. I have links to the of
 - [libsdl2-image-devv](https://www.libsdl.org/projects/SDL_image/)
 - [libsdl2-ttf-dev](https://www.libsdl.org/projects/SDL_ttf/)
 - [libsdl2-mixer-dev](https://www.libsdl.org/projects/SDL_mixer/)
-- [libboost-all-dev](http://www.boost.org/) >= Version 1.61.0 (See below)
+- [libboost-all-dev](http://www.boost.org/) >= Version 1.60.0 (Older might work. See below for building instructions.)
 - ccache (recommended)
 - libcairo2-dev
 - libglew-dev

@@ -6,19 +6,29 @@ Compilation Instructions
 ========================
 I'm going to assume you are able to download packages via a package manager. I've done this on Debian and on OpenSUSE. Since Anura uses the latest stable version of Boost, you'll need to build it unless you're using something like ArchLinux. **ALSO: I'm assuming you have the git packages installed.**
 
-Make sure you have the development libraries in the list. I have links to the official websites, and also the names of the Debian packages. If you're not using Debian, your distro's package names are probably different.
+Make sure you have the development libraries in the list. I have links to the official websites, and also the names of the Debian packages. If you're not using Debian, your distro's package names are probably different. (Keep in mind that Ubuntu is based on Debian, so your package names are probably similar, if not identical.)
 
+- [g++](https://packages.debian.org/jessie/g++) (Known as gcc-c++ on OpenSUSE)
 - [libsdl2-dev](https://www.libsdl.org/)
 - [libsdl2-image-devv](https://www.libsdl.org/projects/SDL_image/)
 - [libsdl2-ttf-dev](https://www.libsdl.org/projects/SDL_ttf/)
 - [libsdl2-mixer-dev](https://www.libsdl.org/projects/SDL_mixer/)
-- [libboost-all-dev](http://www.boost.org/) >= Version 1.60.0 (Older might work. See below for building instructions.)
+- [libboost-all-dev](http://www.boost.org/) >= Version 1.58.0 (Older might work. See below for building instructions.)
 - ccache (recommended)
 - libcairo2-dev
 - libglew-dev
 - libglw1-mesa-dev (probably required)
 
-Compiling SDL is pretty straight forward, but you usually can just get it from your package manager.
+**Note about OpenSUSE:** I was able to get Anura to build on OpenSUSE. However, I needed to get ALL of the packages listed above (but with different names! OpenSUSE), I also needed to install `libicu-devel`.
+
+
+*The remainder of this guide applies to any distro.*
+
+Building SDL
+------------
+Compiling SDL is pretty straight forward, but you usually can just get it from your package manager. If you can't click the links above, and in each you'll have to extract it and run `./configure`, `make`, and `sudo make install`.
+
+As a special note, for Anura to play any sound effects or music, SDL2_mixer **must** have support for ogg and wav files, so if you get a warning that either of those are unavailable, *go get the missing packages*. Once that's done, restart the compile steps for SDL_mixer. (Run `make clean` if you need to.)
 
 Building Boost
 --------------

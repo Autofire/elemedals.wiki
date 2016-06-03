@@ -1,6 +1,6 @@
 Yes, you can download Anura from [their wiki](https://github.com/anura-engine/anura/wiki/Prebuilt-Binaries), but the build-bot isn't perfect and breaks from time to time. Also, if you're impatient it may be better if you can build stuff yourself. Besides, once it's working, you can really easily update stuff.
 
-If you can get that binary working, just skip down to the **Downloading Elemedals** section.
+If you can get that binary working, just skip down to the [Downloading Elemedals](#elem-download) section.
 
 # Table of Contents
 + [Compilation Instructions](#compile)
@@ -11,9 +11,11 @@ If you can get that binary working, just skip down to the **Downloading Elemedal
  + [Boost](#Boost)
 + [Getting Anura](#anura)
  + [Building Anura](#anura-build)
-  + [Installing Anura](#anura-install)
+    + [Installing Anura](#anura-install)
 + [Getting/Configuring Elemedals](#elem)
  + [Downloading Elemedals](#elem-download)
+    + [Using Anura](#elem-download-anura)
+    + [Using Git](#elem-download-git)
  + [Finishing the Elemedals Installation](#elem-install)
 + [Final Notes](#notes)
 
@@ -105,7 +107,20 @@ At this point, you should be able to run the `anura` executable you ran. It won'
 ## Downloading Elemedals
 You have two options (all paths are assuming Anura is in your home directory):
 
-- **Using Git**: This lets you update the game whenever you want. Of course, it may not always be stable, but if you want to help develop the game (or any game with Anura), this is the best way to go. **Beware! Doing this will stop Anura from auto-updating the game!** Run
+<a name="elem-download-anura"/>
+### Using Anura
+This is the more user-friendly, hands-free method. This is fine for most people. Run
+````
+./anura --utility=install_module elemedals
+````
+
+After this does its magic, skip down to [Finishing the Elemedals Installation](#elem-install).
+
+<a name="elem-download-git"/>
+### Using Git
+This lets you update the game whenever you want, and will typically be more bleeding-edge than the other option. Of course, this may not always be stable, but if you want to help develop the game (or any game with Anura), this is the best way to go. **Beware! Doing this will stop Anura from auto-updating the game! (See the [Note on Anura's update feature](#updates))**
+
+To use git, run
 ````
 cd ~/anura/modules
 git clone https://github.com/Autofire/elemedals.git
@@ -116,15 +131,11 @@ cd ~/anura/modules/elemedals
 git pull
 ````
 
-- **Letting Anura Download it**: This is the more user-friendly, hands-free method. This is fine for most people. Run
-````
-./anura --utility=install_module elemedals
-````
+**Note for developers:** If you used git to download ANY module, Anura will NOT automatically update that module unless you force it to. However, if you do let Anura download/update at ANY point a module, it downloads the stuff to `$HOME/.<module_name>/dlc`. If Anura finds this first folder, it will **ignore** the folder located in `<anura_root_folder>/modules/<module_name>`. **If you are a game developer, be extra careful about this!**
 
 <a name="elem-install"/>
 ## Finishing the Elemedals Installation
-You can run Elemedals by invoking `./anura --module=elemedals` from the Anura directory, but this is tedious and doesn't invoke the auto-update feature. There's a better way: place [this file](https://raw.githubusercontent.com/Autofire/elemedals/master/master-config.cfg) in the folder where the `anura` executable is located. If done successfully, you can now run Elemedals just by running `./anura`.
-
+You can run Elemedals by invoking `./anura --module=elemedals` from the Anura directory. Not only is this tedious, it doesn't invoke the auto-update feature. There's a better way: place [this file](https://raw.githubusercontent.com/Autofire/elemedals/master/master-config.cfg) in the folder where the `anura` executable is located. If done successfully, you can now run Elemedals just by running `./anura`.
 
 <a name="notes"/>
 # Final Notes

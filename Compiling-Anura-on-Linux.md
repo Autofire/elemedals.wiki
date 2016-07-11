@@ -36,11 +36,11 @@ Make sure you have the development libraries in the list. I have links to the of
 - ccache (recommended)
 - libcairo2-dev
 - libglew-dev
-- libglw1-mesa-dev (probably required)
+- libglw1-mesa-dev (probably required...but you may want to skip this if possible. I've had it conflict with an Nvidia driver at one point. That was a while ago and I don't recall how I resolved the issue. I don't seem to get the problem again on new systems.)
 
 <a name="OpenSUSE"/>
 ## OpenSUSE
-I was able to get Anura to build on OpenSUSE. However, I needed to get ALL of the packages listed above (but with different names! OpenSUSE), I also needed to install `libicu-devel`.
+I was able to get Anura to build on OpenSUSE. I needed to get ALL of the packages listed above (but with different names!), and I also needed to install `libicu-devel`.
 
 
 *The remainder of this guide applies to any distro.*
@@ -90,7 +90,7 @@ git pull
 make
 ````
 
-If you get no errors (warnings are okay), you've had success! Even if you try running Anura at this point, it won't open anything. This is normal because Anura comes with no games. However, Anura **can** install various games off its server, or you can download them yourself. (More on that in the next major section.)
+If you get no errors (warnings are okay), you've had success! Even if you try running Anura at this point, it won't open anything. This is normal because Anura comes with no games. However, Anura **can** install various games off its server, or you can download them yourself. (More on that in the below.)
 
 <a name="anura-install"/>
 ### Installing Anura

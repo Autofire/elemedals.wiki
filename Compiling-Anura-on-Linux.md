@@ -28,7 +28,7 @@ I'm going to assume you are able to download packages via a package manager. I'v
 Make sure you have the development libraries in the list. I have links to the official websites, and also the names of the Debian packages. If you're not using Debian, your distro's package names are probably different. (Keep in mind that Ubuntu is based on Debian, so your package names are probably similar, if not identical.)
 
 - [g++](https://packages.debian.org/jessie/g++) (Known as gcc-c++ on OpenSUSE)
-- [libsdl2-dev](https://www.libsdl.org/)
+- [libsdl2-dev](https://www.libsdl.org/) (2.0.4 at minimum)
 - [libsdl2-image-devv](https://www.libsdl.org/projects/SDL_image/)
 - [libsdl2-ttf-dev](https://www.libsdl.org/projects/SDL_ttf/)
 - [libsdl2-mixer-dev](https://www.libsdl.org/projects/SDL_mixer/)
